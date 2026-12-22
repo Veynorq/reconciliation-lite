@@ -28,3 +28,8 @@ Veynorq — Intelligence. Precision. Autonomy.
 
 ## Use
 This original lightweight demonstration is available at no charge for evaluation and educational use. Public GitHub viewing and forking rights under GitHub's terms are unaffected. It is not the proprietary delivery toolkit; no paid product code, customer records, or internal infrastructure are included.
+
+
+## Veynorq product catalog
+
+Explore the [USD reconciliation Excel template](https://veynorq-command-center.pages.dev/?lang=en&utm_source=github#product-usd-excel) and other original digital tools in our [multilingual website](https://veynorq-command-center.pages.dev/?lang=en&utm_source=github#products). The website directs purchases to their official marketplace. GitHub launch coupon **VEYGIT10** gives 10% off the three listed Gumroad Excel templates through 2026-12-29 10:32 UTC; regular pricing resumes after expiration.
